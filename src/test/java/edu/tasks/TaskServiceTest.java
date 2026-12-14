@@ -4,7 +4,7 @@ public final class TaskServiceTest {
     public static void main(String[] args) {
         TaskService service = new TaskService();
         Task task = service.add("Prepare report");
-        if (task.id() != 2 || task.done()
+        if (task.id() != 1 || task.done()
                 || service.list().size() != 1
                 || !task.title().equals("Prepare report")) {
             throw new AssertionError("TC-02: task was not added correctly");
