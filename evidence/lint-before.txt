@@ -1,0 +1,39 @@
+versions/before-lint/edu/tasks/Main.java:16: warning: [cast] redundant cast to String
+                String arg = parts.length == 2 ? (String) parts[1] : "";
+                                                 ^
+versions/before-lint/edu/tasks/Main.java:20: warning: [static] static method should be qualified by type name, Main, instead of by an expression
+                        case "list" -> new Main().printTasks(service.list());
+                                                 ^
+versions/before-lint/edu/tasks/TaskService.java:10: warning: [rawtypes] found raw type: LinkedHashMap
+    private final Map<Integer, Task> tasks = new LinkedHashMap();
+                                                 ^
+  missing type arguments for generic class LinkedHashMap<K,V>
+  where K,V are type-variables:
+    K extends Object declared in class LinkedHashMap
+    V extends Object declared in class LinkedHashMap
+versions/before-lint/edu/tasks/TaskService.java:10: warning: [unchecked] unchecked conversion
+    private final Map<Integer, Task> tasks = new LinkedHashMap();
+                                             ^
+  required: Map<Integer,Task>
+  found:    LinkedHashMap
+versions/before-lint/edu/tasks/TaskService.java:21: warning: [rawtypes] found raw type: ArrayList
+    public List<Task> list() { return new ArrayList(tasks.values()); }
+                                          ^
+  missing type arguments for generic class ArrayList<E>
+  where E is a type-variable:
+    E extends Object declared in class ArrayList
+versions/before-lint/edu/tasks/TaskService.java:21: warning: [unchecked] unchecked call to ArrayList(Collection<? extends E>) as a member of the raw type ArrayList
+    public List<Task> list() { return new ArrayList(tasks.values()); }
+                                      ^
+  where E is a type-variable:
+    E extends Object declared in class ArrayList
+versions/before-lint/edu/tasks/TaskService.java:21: warning: [unchecked] unchecked conversion
+    public List<Task> list() { return new ArrayList(tasks.values()); }
+                                      ^
+  required: List<Task>
+  found:    ArrayList
+versions/before-lint/edu/tasks/TaskService.java:39: warning: [cast] redundant cast to Task
+        Task task = (Task) tasks.get(id);
+                    ^
+8 warnings
+Static compiler checks completed.

@@ -1,0 +1,7 @@
+[1/4] Compile Java sources (release 17)
+[2/4] Compile test sources
+[3/4] Run functional test
+TC-02 PASS: new task is saved in the list
+[4/4] Package JAR
+-rw-r--r-- 1 root root 5.0K Dec 14 19:37 target/task-manager-1.0.0.jar
+BUILD SUCCESS (local JDK pipeline)

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "TC-01",
+    "name": "Empty list",
+    "command": "list",
+    "expected": "No tasks",
+    "actual": "No tasks",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-02",
+    "name": "Add task",
+    "command": "add Prepare report",
+    "expected": "Added: 1 [open] Prepare report",
+    "actual": "Added: 1 [open] Prepare report",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-03",
+    "name": "Reject blank title",
+    "command": "add",
+    "expected": "Error: Title is required",
+    "actual": "Error: Title is required",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-04",
+    "name": "List tasks",
+    "command": "list",
+    "expected": "1 [open] Prepare report",
+    "actual": "1 [open] Prepare report",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-05",
+    "name": "Complete task",
+    "command": "done 1",
+    "expected": "Completed: 1 [done] Prepare report",
+    "actual": "Completed: 1 [done] Prepare report",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-06",
+    "name": "Unknown ID",
+    "command": "done 99",
+    "expected": "Error: Task not found: 99",
+    "actual": "Error: Task not found: 99",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-07",
+    "name": "Search exact case",
+    "command": "search Prepare",
+    "expected": "1 [done] Prepare report",
+    "actual": "1 [done] Prepare report",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-08",
+    "name": "Search ignoring case",
+    "command": "search prepare",
+    "expected": "1 [done] Prepare report",
+    "actual": "No tasks",
+    "status": "FAIL"
+  },
+  {
+    "id": "TC-09",
+    "name": "Delete task",
+    "command": "delete 1",
+    "expected": "Deleted: 1 [done] Prepare report",
+    "actual": "Deleted: 1 [done] Prepare report",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-10",
+    "name": "List after deletion",
+    "command": "list",
+    "expected": "No tasks",
+    "actual": "No tasks",
+    "status": "PASS"
+  }
+]

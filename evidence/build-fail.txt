@@ -1,0 +1,6 @@
+[1/4] Compile Java sources (release 17)
+[2/4] Compile test sources
+[3/4] Run functional test
+Exception in thread "main" java.lang.AssertionError: TC-02: task was not added correctly
+	at edu.tasks.TaskServiceTest.main(TaskServiceTest.java:10)
+Exit code: 1

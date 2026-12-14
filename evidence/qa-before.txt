@@ -1,0 +1,33 @@
+Task Manager 1.0 | type help
+TC-01 Empty list | PASS
+  > list
+  No tasks
+TC-02 Add task | PASS
+  > add Prepare report
+  Added: 1 [open] Prepare report
+TC-03 Reject blank title | PASS
+  > add
+  Error: Title is required
+TC-04 List tasks | PASS
+  > list
+  1 [open] Prepare report
+TC-05 Complete task | PASS
+  > done 1
+  Completed: 1 [done] Prepare report
+TC-06 Unknown ID | PASS
+  > done 99
+  Error: Task not found: 99
+TC-07 Search exact case | PASS
+  > search Prepare
+  1 [done] Prepare report
+TC-08 Search ignoring case | FAIL
+  > search prepare
+  No tasks
+  Expected: 1 [done] Prepare report
+TC-09 Delete task | PASS
+  > delete 1
+  Deleted: 1 [done] Prepare report
+TC-10 List after deletion | PASS
+  > list
+  No tasks
+Result: 9/10 passed
